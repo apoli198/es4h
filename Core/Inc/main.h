@@ -41,7 +41,14 @@ extern "C" {
 
 /* Exported constants --------------------------------------------------------*/
 /* USER CODE BEGIN EC */
+#define V3 3.3
+#define V5 5.0
 
+#define TMP_TREF 298.15
+#define TMP_RSER 10000.0
+#define TMP_RREF 100000.0
+#define TMP_BVAL 3950.0
+#define ADC_LEVELS 4096
 /* USER CODE END EC */
 
 /* Exported macro ------------------------------------------------------------*/
